@@ -38,14 +38,14 @@ lately that means going down to the low level stuff: verilog simulators, debug p
 
 ### some fixes that got merged
 <!-- PRSTATS:START -->
-**92** PRs merged into **28** repos · **69** open right now
+**95** PRs merged into **29** repos · **66** open right now
 
 latest ones:
+- [pymodbus-dev/pymodbus#3106](https://github.com/pymodbus-dev/pymodbus/pull/3106) Limit Write Multiple Coils to 1968 coils and answer ILLEGAL_VALUE (2026-11-28)
+- [trabucayre/openFPGALoader#784](https://github.com/trabucayre/openFPGALoader/pull/784) jedParser: fail on an E field without its feabits line (2026-11-28)
+- [trabucayre/openFPGALoader#783](https://github.com/trabucayre/openFPGALoader/pull/783) ihexParser: reject lines too short for their record (2026-11-28)
 - [wiedehopf/readsb#219](https://github.com/wiedehopf/readsb/pull/219) cpr: wrap the relative longitude after the range check (2026-11-27)
 - [veryl-lang/veryl#3692](https://github.com/veryl-lang/veryl/pull/3692) fix(simulator): evaluate the right operand of &&, || and ?: arms only when taken (2026-11-27)
-- [grame-cncm/faust#1430](https://github.com/grame-cncm/faust/pull/1430) route(): report an error for a negative number of inputs or outputs (2026-11-27)
-- [trabucayre/openFPGALoader#782](https://github.com/trabucayre/openFPGALoader/pull/782) mcsParser: return failure on an empty line (2026-11-26)
-- [trabucayre/openFPGALoader#779](https://github.com/trabucayre/openFPGALoader/pull/779) configBitstreamParser: fail on truncated gzip instead of looping forever (2026-11-26)
 
 <sub>updates by itself every few hours</sub>
 <!-- PRSTATS:END -->
