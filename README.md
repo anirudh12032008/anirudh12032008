@@ -38,14 +38,14 @@ lately that means going down to the low level stuff: verilog simulators, debug p
 
 ### some fixes that got merged
 <!-- PRSTATS:START -->
-**96** PRs merged into **30** repos · **69** open right now
+**98** PRs merged into **30** repos · **71** open right now
 
 latest ones:
+- [hathach/tinyusb#4626](https://github.com/hathach/tinyusb/pull/4626) dfu: accept UPLOAD only in dfuIDLE (2026-11-29)
+- [probe-rs/probe-rs#4794](https://github.com/probe-rs/probe-rs/pull/4794) gdb: Take memory map flash sectors from the loader's algorithm (2026-11-29)
 - [FPGAwars/apio#1203](https://github.com/FPGAwars/apio/pull/1203) Scan $readmemb() and spaced $readmem calls as dependencies (2026-11-28)
 - [pymodbus-dev/pymodbus#3106](https://github.com/pymodbus-dev/pymodbus/pull/3106) Limit Write Multiple Coils to 1968 coils and answer ILLEGAL_VALUE (2026-11-28)
 - [trabucayre/openFPGALoader#784](https://github.com/trabucayre/openFPGALoader/pull/784) jedParser: fail on an E field without its feabits line (2026-11-28)
-- [trabucayre/openFPGALoader#783](https://github.com/trabucayre/openFPGALoader/pull/783) ihexParser: reject lines too short for their record (2026-11-28)
-- [wiedehopf/readsb#219](https://github.com/wiedehopf/readsb/pull/219) cpr: wrap the relative longitude after the range check (2026-11-27)
 
 <sub>updates by itself every few hours</sub>
 <!-- PRSTATS:END -->
