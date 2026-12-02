@@ -38,14 +38,14 @@ lately that means going down to the low level stuff: verilog simulators, debug p
 
 ### some fixes that got merged
 <!-- PRSTATS:START -->
-**99** PRs merged into **31** repos · **70** open right now
+**105** PRs merged into **34** repos · **64** open right now
 
 latest ones:
-- [ekiwi/wellen#155](https://github.com/ekiwi/wellen/pull/155) vcd: return an error for value changes of undeclared ids (2026-11-30)
-- [hathach/tinyusb#4626](https://github.com/hathach/tinyusb/pull/4626) dfu: accept UPLOAD only in dfuIDLE (2026-11-29)
-- [probe-rs/probe-rs#4794](https://github.com/probe-rs/probe-rs/pull/4794) gdb: Take memory map flash sectors from the loader's algorithm (2026-11-29)
-- [FPGAwars/apio#1203](https://github.com/FPGAwars/apio/pull/1203) Scan $readmemb() and spaced $readmem calls as dependencies (2026-11-28)
-- [pymodbus-dev/pymodbus#3106](https://github.com/pymodbus-dev/pymodbus/pull/3106) Limit Write Multiple Coils to 1968 coils and answer ILLEGAL_VALUE (2026-11-28)
+- [riscv-software-src/riscv-isa-sim#2635](https://github.com/riscv-software-src/riscv-isa-sim/pull/2635) Apply dmstatus havereset and dmcs2 hgwrite to all selected harts (2026-12-02)
+- [riscv-software-src/riscv-isa-sim#2639](https://github.com/riscv-software-src/riscv-isa-sim/pull/2639) Make jvt.MODE read-only zero (2026-12-02)
+- [SanDisk-Open-Source/pyvcd#49](https://github.com/SanDisk-Open-Source/pyvcd/pull/49) fix: validate variable sizes in register_var() (2026-12-01)
+- [SanDisk-Open-Source/pyvcd#47](https://github.com/SanDisk-Open-Source/pyvcd/pull/47) fix: reject dump_off() and dump_on() after close() (2026-12-01)
+- [JyotiPatewar/full-stack-mern#10](https://github.com/JyotiPatewar/full-stack-mern/pull/10) fix(auth): add login and role checks to all api routes (2026-12-01)
 
 <sub>updates by itself every few hours</sub>
 <!-- PRSTATS:END -->
