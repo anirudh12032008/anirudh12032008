@@ -38,14 +38,14 @@ lately that means going down to the low level stuff: verilog simulators, debug p
 
 ### some fixes that got merged
 <!-- PRSTATS:START -->
-**108** PRs merged into **35** repos · **61** open right now
+**111** PRs merged into **38** repos · **58** open right now
 
 latest ones:
+- [knurling-rs/defmt#1124](https://github.com/knurling-rs/defmt/pull/1124) defmt-test: don't run tests marked #[ignore] (2026-12-04)
+- [micropython/micropython#19828](https://github.com/micropython/micropython/pull/19828) Mpy tool freeze nan inf (2026-12-04)
+- [lvgl/lvgl#10921](https://github.com/lvgl/lvgl/pull/10921) fix(svg): keep SVG text upright after a label has been drawn (2026-12-04)
 - [TinyTapeout/tt-support-tools#194](https://github.com/TinyTapeout/tt-support-tools/pull/194) fix(project_checks): report malformed info.yaml instead of passing the docs check (2026-12-03)
 - [steveicarus/iverilog#1906](https://github.com/steveicarus/iverilog/pull/1906) Support non-blocking assignments to class handles (2026-12-02)
-- [steveicarus/iverilog#1908](https://github.com/steveicarus/iverilog/pull/1908) Support events as class properties (2026-12-02)
-- [riscv-software-src/riscv-isa-sim#2635](https://github.com/riscv-software-src/riscv-isa-sim/pull/2635) Apply dmstatus havereset and dmcs2 hgwrite to all selected harts (2026-12-02)
-- [riscv-software-src/riscv-isa-sim#2639](https://github.com/riscv-software-src/riscv-isa-sim/pull/2639) Make jvt.MODE read-only zero (2026-12-02)
 
 <sub>updates by itself every few hours</sub>
 <!-- PRSTATS:END -->
