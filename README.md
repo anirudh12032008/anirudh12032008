@@ -38,14 +38,14 @@ lately that means going down to the low level stuff: verilog simulators, debug p
 
 ### some fixes that got merged
 <!-- PRSTATS:START -->
-**111** PRs merged into **38** repos · **58** open right now
+**112** PRs merged into **38** repos · **57** open right now
 
 latest ones:
+- [steveicarus/iverilog#1910](https://github.com/steveicarus/iverilog/pull/1910) Add streaming concatenations of packed operands (part 1) (2026-12-10)
 - [knurling-rs/defmt#1124](https://github.com/knurling-rs/defmt/pull/1124) defmt-test: don't run tests marked #[ignore] (2026-12-04)
 - [micropython/micropython#19828](https://github.com/micropython/micropython/pull/19828) Mpy tool freeze nan inf (2026-12-04)
 - [lvgl/lvgl#10921](https://github.com/lvgl/lvgl/pull/10921) fix(svg): keep SVG text upright after a label has been drawn (2026-12-04)
 - [TinyTapeout/tt-support-tools#194](https://github.com/TinyTapeout/tt-support-tools/pull/194) fix(project_checks): report malformed info.yaml instead of passing the docs check (2026-12-03)
-- [steveicarus/iverilog#1906](https://github.com/steveicarus/iverilog/pull/1906) Support non-blocking assignments to class handles (2026-12-02)
 
 <sub>updates by itself every few hours</sub>
 <!-- PRSTATS:END -->
