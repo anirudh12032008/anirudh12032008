@@ -38,7 +38,7 @@ lately that means going down to the low level stuff: verilog simulators, debug p
 
 ### some fixes that got merged
 <!-- PRSTATS:START -->
-**113** PRs merged into **39** repos · **54** open right now
+**113** PRs merged into **39** repos · **53** open right now
 
 latest ones:
 - [pyvisa/pyvisa#1007](https://github.com/pyvisa/pyvisa/pull/1007) Parse integer ASCII blocks as int64 when using NumPy (2026-12-11)
