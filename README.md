@@ -38,14 +38,14 @@ lately that means going down to the low level stuff: verilog simulators, debug p
 
 ### some fixes that got merged
 <!-- PRSTATS:START -->
-**114** PRs merged into **40** repos · **51** open right now
+**115** PRs merged into **41** repos · **50** open right now
 
 latest ones:
+- [devbisme/skidl#335](https://github.com/devbisme/skidl/pull/335) Keep SPICE subcircuit node order when a pin is unconnected (2026-12-19)
 - [pyuvm/pyuvm#463](https://github.com/pyuvm/pyuvm/pull/463) Fix UVMQueue.peek starving a waiting get() (2026-12-18)
 - [pyvisa/pyvisa#1007](https://github.com/pyvisa/pyvisa/pull/1007) Parse integer ASCII blocks as int64 when using NumPy (2026-12-11)
 - [steveicarus/iverilog#1910](https://github.com/steveicarus/iverilog/pull/1910) Add streaming concatenations of packed operands (part 1) (2026-12-10)
 - [knurling-rs/defmt#1124](https://github.com/knurling-rs/defmt/pull/1124) defmt-test: don't run tests marked #[ignore] (2026-12-04)
-- [micropython/micropython#19828](https://github.com/micropython/micropython/pull/19828) Mpy tool freeze nan inf (2026-12-04)
 
 <sub>updates by itself every few hours</sub>
 <!-- PRSTATS:END -->
