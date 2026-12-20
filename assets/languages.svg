@@ -5,10 +5,10 @@ text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#24292f}
 </style>
 <rect class="bg" x=".5" y=".5" width="599" height="119" rx="10"/>
 <text x="30" y="32" font-size="14" font-weight="600">what I write the most</text>
-<rect x="30.0" y="46" width="367.4" height="10" rx="2" fill="#2da44e"/>
-<rect x="399.4" y="46" width="93.6" height="10" rx="2" fill="#0969da"/>
-<rect x="495.0" y="46" width="54.8" height="10" rx="2" fill="#bf3989"/>
-<rect x="551.8" y="46" width="10.7" height="10" rx="2" fill="#d4a72c"/>
+<rect x="30.0" y="46" width="367.3" height="10" rx="2" fill="#2da44e"/>
+<rect x="399.3" y="46" width="93.6" height="10" rx="2" fill="#0969da"/>
+<rect x="494.9" y="46" width="54.8" height="10" rx="2" fill="#bf3989"/>
+<rect x="551.7" y="46" width="10.9" height="10" rx="2" fill="#d4a72c"/>
 <rect x="564.5" y="46" width="1.0" height="10" rx="2" fill="#8250df"/>
 <rect x="566.1" y="46" width="1.0" height="10" rx="2" fill="#cf222e"/>
 <rect x="567.7" y="46" width="1.0" height="10" rx="2" fill="#1b7c83"/>
