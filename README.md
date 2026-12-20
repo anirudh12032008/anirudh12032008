@@ -38,7 +38,7 @@ lately that means going down to the low level stuff: verilog simulators, debug p
 
 ### some fixes that got merged
 <!-- PRSTATS:START -->
-**115** PRs merged into **41** repos · **50** open right now
+**115** PRs merged into **41** repos · **47** open right now
 
 latest ones:
 - [devbisme/skidl#335](https://github.com/devbisme/skidl/pull/335) Keep SPICE subcircuit node order when a pin is unconnected (2026-12-19)
