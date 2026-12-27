@@ -20,5 +20,5 @@ text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#24292f}
 <circle cx="35" cy="96" r="5" fill="#8250df"/><text x="45" y="100" font-size="12">SystemVerilog <tspan class="mut">0%</tspan></text>
 <circle cx="170" cy="96" r="5" fill="#cf222e"/><text x="180" y="100" font-size="12">EJS <tspan class="mut">0%</tspan></text>
 <circle cx="305" cy="96" r="5" fill="#1b7c83"/><text x="315" y="100" font-size="12">C++ <tspan class="mut">0%</tspan></text>
-<circle cx="440" cy="96" r="5" fill="#6e7781"/><text x="450" y="100" font-size="12">Ren'Py <tspan class="mut">0%</tspan></text>
+<circle cx="440" cy="96" r="5" fill="#6e7781"/><text x="450" y="100" font-size="12">GDScript <tspan class="mut">0%</tspan></text>
 </svg>
