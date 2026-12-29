@@ -11,7 +11,7 @@ text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#24292f}
 <rect x="551.3" y="46" width="11.1" height="10" rx="2" fill="#d4a72c"/>
 <rect x="564.4" y="46" width="1.0" height="10" rx="2" fill="#8250df"/>
 <rect x="566.0" y="46" width="1.0" height="10" rx="2" fill="#cf222e"/>
-<rect x="567.6" y="46" width="1.0" height="10" rx="2" fill="#1b7c83"/>
+<rect x="567.5" y="46" width="1.0" height="10" rx="2" fill="#1b7c83"/>
 <rect x="568.9" y="46" width="1.0" height="10" rx="2" fill="#6e7781"/>
 <circle cx="35" cy="76" r="5" fill="#2da44e"/><text x="45" y="80" font-size="12">C <tspan class="mut">68%</tspan></text>
 <circle cx="170" cy="76" r="5" fill="#0969da"/><text x="180" y="80" font-size="12">TypeScript <tspan class="mut">18%</tspan></text>

@@ -38,7 +38,7 @@ lately that means going down to the low level stuff: verilog simulators, debug p
 
 ### some fixes that got merged
 <!-- PRSTATS:START -->
-**116** PRs merged into **42** repos · **46** open right now
+**116** PRs merged into **42** repos · **44** open right now
 
 latest ones:
 - [berkeley-abc/abc#620](https://github.com/berkeley-abc/abc/pull/620) Index the file reader character map with an unsigned char (2026-12-27)
