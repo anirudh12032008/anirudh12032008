@@ -38,14 +38,14 @@ lately that means going down to the low level stuff: verilog simulators, debug p
 
 ### some fixes that got merged
 <!-- PRSTATS:START -->
-**116** PRs merged into **42** repos · **44** open right now
+**117** PRs merged into **42** repos · **43** open right now
 
 latest ones:
+- [black-parrot-sdk/bp-tests#59](https://github.com/black-parrot-sdk/bp-tests/pull/59) Add CBO permission regression (black-parrot#1366) (2026-12-30)
 - [berkeley-abc/abc#620](https://github.com/berkeley-abc/abc/pull/620) Index the file reader character map with an unsigned char (2026-12-27)
 - [devbisme/skidl#335](https://github.com/devbisme/skidl/pull/335) Keep SPICE subcircuit node order when a pin is unconnected (2026-12-19)
 - [pyuvm/pyuvm#463](https://github.com/pyuvm/pyuvm/pull/463) Fix UVMQueue.peek starving a waiting get() (2026-12-18)
 - [pyvisa/pyvisa#1007](https://github.com/pyvisa/pyvisa/pull/1007) Parse integer ASCII blocks as int64 when using NumPy (2026-12-11)
-- [steveicarus/iverilog#1910](https://github.com/steveicarus/iverilog/pull/1910) Add streaming concatenations of packed operands (part 1) (2026-12-10)
 
 <sub>updates by itself every few hours</sub>
 <!-- PRSTATS:END -->
